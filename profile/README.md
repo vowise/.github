@@ -7,14 +7,15 @@
 <h1 align="center">Vowise</h1>
 
 <p align="center">
-  <strong>Turn voice into wisdom — Personal Voice Context, Judgment Layer &amp; Voice-to-Video for Humans and AI Agents.</strong>
+  <strong>Voice-first personal AI workspace: Living Memory, Thinkboards, Content Studio &amp; Zero-API-Key OAuth 2.1 Remote MCP for Humans and AI Agents.</strong>
 </p>
 
 <p align="center">
   <a href="https://www.vowise.com">Website</a> ·
-  <a href="https://www.vowise.com/mcp/">Remote MCP Guide</a> ·
-  <a href="https://www.vowise.com/agents/">Agent Integrations</a> ·
-  <a href="https://www.vowise.com/tools/decision-xray/">60s Decision X-Ray</a> ·
+  <a href="https://www.vowise.com/start/">Watch 53s Demo</a> ·
+  <a href="https://www.vowise.com/use-cases/">Use Cases</a> ·
+  <a href="https://www.vowise.com/mcp/">Remote MCP</a> ·
+  <a href="https://www.vowise.com/api/v1/agent/openapi.json">OpenAPI 3.1</a> ·
   <a href="https://www.vowise.com/llms.txt">llms.txt</a>
 </p>
 
@@ -26,8 +27,12 @@
 Zero-API-key **OAuth 2.1 Remote MCP** connector, cross-client **Agent Skill (`SKILL.md`)**, and lightweight MIT **CLI** (`@vowise/agent`) with zero external runtime dependencies.
 
 - Connect Claude Code, Cursor, ChatGPT, Codex, Gemini CLI, and OpenClaw to your personal voice journals, Favorites, active Matters, Personal Judgment principles, and Voice-to-Video Content Studio.
+- The [vowise-agent repository](https://github.com/vowise/vowise-agent) bundles three skills for agent access, getting started, and voice-to-content workflows.
+- Find Vowise on [Official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.vowise%2Fvowise-agent), [Glama](https://glama.ai/mcp/servers/vowise/vowise-agent), [skills.sh](https://skills.sh/vowise/vowise-agent), and [mcptry](https://mcptry.com/servers?q=vowise).
+- Use the [OpenAPI 3.1 specification](https://www.vowise.com/api/v1/agent/openapi.json) to integrate directly.
+- The [Vowise website package](https://www.vowise.com/import-tools/manifest.json) includes five skills for journal import, note import, book import, agent access, and the judgment loop.
 - Remote MCP endpoint: `https://www.vowise.com/api/v1/agent/mcp`
-- Install the skill in one command:
+- Install the repository skills in one command:
   ```bash
   npx skills add vowise/vowise-agent
   ```
@@ -44,7 +49,7 @@ A `<10ms`, 0-token deterministic policy and tradeoff gate for AI agents, powered
 ## Connect Your Agent in 60 Seconds
 
 ```bash
-# Install the cross-client Vowise Agent Skill
+# Install the bundled Vowise Agent Skills
 npx skills add vowise/vowise-agent
 
 # Add the hosted OAuth 2.1 Remote MCP server in Claude Code
