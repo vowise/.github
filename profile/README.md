@@ -7,7 +7,7 @@
 <h1 align="center">Vowise</h1>
 
 <p align="center">
-  <strong>Voice-first personal AI workspace: Living Memory, Thinkboards, Content Studio &amp; Zero-API-Key OAuth 2.1 Remote MCP for Humans and AI Agents.</strong>
+  <strong>Bring voice notes and reading highlights into Thinkboard. Check sources in Reports V3 and create in Content Studio. Connect assistants via OAuth 2.1 Remote MCP without an API key.</strong>
 </p>
 
 <p align="center">
